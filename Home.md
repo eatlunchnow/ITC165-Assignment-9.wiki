@@ -1,0 +1,1 @@
+Button click which displays phone's contacts
